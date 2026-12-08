@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descargar APK</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            display: flex;
+            flex-direction: column; /* Apila los elementos verticalmente */
+            justify-content: center;
+            align-items: center;
+            gap: 24px; /* Separación entre el título y el botón */
+            min-height: 100vh;
+            padding: 20px;
+            background-color: #121212;
+            font-family: system-ui, -apple-system, sans-serif;
+            text-align: center; /* Centra el texto si ocupa dos líneas en celular */
+        }
+        h1 {
+            color: #ffffff;
+            font-size: 2rem;
+            font-weight: 700;
+        }
+        .btn-descarga {
+            background-color: #10b981;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 1.25rem;
+            font-weight: 600;
+            padding: 18px 36px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(16, 185, 129, 0.35);
+            transition: transform 0.2s, background-color 0.2s;
+        }
+        .btn-descarga:hover {
+            background-color: #059669;
+            transform: scale(1.03);
+        }
+        .btn-descarga:active {
+            transform: scale(0.98);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Descargar APK de SGC Laboral</h1>
+
+    <a href="app-release.apk" download class="btn-descarga">
+        Descargar APK
+    </a>
+
+</body>
+</html>
